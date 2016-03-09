@@ -1,4 +1,3 @@
-# II UWr app
 This app is for students of Computer Science at University of Wrocław.
 Main purpose of app is to access [[Fereol]] system.
 
