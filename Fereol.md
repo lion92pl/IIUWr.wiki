@@ -1,4 +1,3 @@
-# Fereol
 Fereol is internal course management system.
 
 Students use it to:
