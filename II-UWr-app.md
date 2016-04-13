@@ -10,3 +10,5 @@ Main purpose of app is to access [[Fereol]] system.
  * [Common](https://github.com/lion92pl/IIUWr/tree/dev/IIUWr/Fereol/Common) - communication layer common implementations
  * [Model](https://github.com/lion92pl/IIUWr/tree/dev/IIUWr/Fereol/Model) - models used for communication with Fereol
  * [HTMLParsing](https://github.com/lion92pl/IIUWr/tree/dev/IIUWr/Fereol/HTMLParsing) - communication layer based on parsing HTML using regular expressions
+
+[[NuGet packages used in this application|NuGet packages]]
