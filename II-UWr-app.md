@@ -3,7 +3,10 @@ Main purpose of app is to access [[Fereol]] system.
 
 ## Projects structure
 
-* IIUWr - main app
+* [IIUWr](https://github.com/lion92pl/IIUWr/tree/dev/IIUWr/IIUWr) - main app (UWP)
+* [ViewModelInterfaces](https://github.com/lion92pl/IIUWr/tree/dev/IIUWr/ViewModelInterfaces) - interfaces for ViewModels (used for x:Bind)
 * Fereol - access layer for [[Fereol]] system
- * Interface - abstraction layer for communication with Fereol
- * Model - models used for communication with Fereol
+ * [Interface](https://github.com/lion92pl/IIUWr/tree/dev/IIUWr/Fereol/Interface) - abstraction layer for communication with Fereol
+ * [Common](https://github.com/lion92pl/IIUWr/tree/dev/IIUWr/Fereol/Common) - communication layer common implementations
+ * [Model](https://github.com/lion92pl/IIUWr/tree/dev/IIUWr/Fereol/Model) - models used for communication with Fereol
+ * [HTMLParsing](https://github.com/lion92pl/IIUWr/tree/dev/IIUWr/Fereol/HTMLParsing) - communication layer based on parsing HTML using regular expressions
