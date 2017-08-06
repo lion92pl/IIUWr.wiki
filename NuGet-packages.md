@@ -17,4 +17,4 @@ XAML converters
 XAML behaviors: for now only ShowFlyoutAction
 ## Third-party NuGet packages
  * [Json.NET](https://www.nuget.org/packages/Newtonsoft.Json/) - used for parsing JSON responses from API
- * [Microsoft.Xaml.Behaviors.Uwp.Managed](https://www.nuget.org/packages/Microsoft.Xaml.Behaviors.Uwp.Managed/) - used for connection view with view model using XAML Behaviors
+ * [Microsoft.Xaml.Behaviors.Uwp.Managed](https://www.nuget.org/packages/Microsoft.Xaml.Behaviors.Uwp.Managed/) - used to connect view with view model using XAML Behaviors
